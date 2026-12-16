@@ -1,0 +1,15 @@
+<section class="fpd-takeoff-card" aria-label="Room material takeoff summary">
+  <header class="fpd-takeoff-header">
+    <strong>{{ takeoff.name }}</strong>
+    <span>{{ takeoff.width_m }} m x {{ takeoff.depth_m }} m</span>
+  </header>
+  <dl class="fpd-takeoff-grid">
+    <div><dt>Floor Area</dt><dd>{{ takeoff.area_sqm }} m2 ({{ takeoff.area_sqft }} sq ft)</dd></div>
+    <div><dt>Perimeter</dt><dd>{{ takeoff.perimeter_m }} m</dd></div>
+    <div><dt>Net Wall Area</dt><dd>{{ takeoff.net_wall_area_sqm }} m2</dd></div>
+    <div><dt>Flooring (+{{ takeoff.waste_pct }}%)</dt><dd>{{ takeoff.flooring_order_sqm }} m2</dd></div>
+    <div><dt>Wall Paint ({{ takeoff.paint_coats }} coats)</dt><dd>{{ takeoff.paint_liters }} L</dd></div>
+    <div><dt>Skirting (+{{ takeoff.waste_pct }}%)</dt><dd>{{ takeoff.skirting_order_m }} m</dd></div>
+  </dl>
+  <p class="fpd-takeoff-note">Indicative planning estimate only. Verify room dimensions on site before ordering materials.</p>
+</section>
